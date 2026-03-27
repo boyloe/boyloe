@@ -66,14 +66,6 @@ That background means I think in systems, I'm comfortable with high-stakes probl
 
 ---
 
-### Currently open to
-
-- ✅ Remote-first full stack roles
-- ✅ React / Rails / TypeScript heavy work
-- ✅ Teams building things that matter
-
----
-
 <div align="center">
 
 *"Somewhere between the mountains and the coast, shipping code."* 🐾
